@@ -23,9 +23,12 @@ During the simulation, the user will first see their original unsorted picks. Th
 <img width="518" height="615" alt="Screenshot 2026-04-13 at 4 09 00 PM" src="https://github.com/user-attachments/assets/41a6a03b-1936-4bdb-8477-e9cccf4d4f7e" />
 
 
-## screenshot of at least one run:
+## screenshot of run:
+<img width="1257" height="678" alt="Screenshot 2026-04-14 at 2 20 41 PM" src="https://github.com/user-attachments/assets/1a61ab54-4d98-4058-8d3a-a147619a9925" />
+<img width="1252" height="644" alt="Screenshot 2026-04-14 at 2 20 52 PM" src="https://github.com/user-attachments/assets/a3511634-c3ed-43ee-80c8-a6fdf5680033" />
 
 ## Steps to Run (local) + requirements.txt
+
 ## Hugging Face Link
 ## Testing (what you tried + edge cases)
 ## Author & Acknowledgment (sources + AI use, if any)
