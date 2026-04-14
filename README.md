@@ -12,7 +12,7 @@ The biggest and most important assumption is that each selected player can be as
 During the simulation, the user will first see their original unsorted picks. Then, as Merge Sort runs, the app will highlight which picks are being split, compared, and merged. At the end, the user will see a final sorted list from best pick to worst pick, along with a letter grade for each pick and an overall average grade for the full team. 
 
 ## Problem Breakdown & Computational Thinking:
-### Decomposition: Load NFL data → filter by position → User makes team → calculate scores → Merge sort best to worst picks → Display results 
+### Decomposition: Load NFL data → User makes team of 6 → calculate scores → Merge sort best to worst picks → Display results 
 ### Pattern Recognition: Every player the user picks follows the same process, score → rank → grade.
 ### Abstraction: hide the complete dataset and non-important algorithmic operations. Show names, position, score, grade, and important sorting steps. 
 ### Algorithmic Design: 
