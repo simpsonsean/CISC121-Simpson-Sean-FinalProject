@@ -28,7 +28,36 @@ During the simulation, the user will first see their original unsorted picks. Th
 <img width="1252" height="644" alt="Screenshot 2026-04-14 at 2 20 52 PM" src="https://github.com/user-attachments/assets/a3511634-c3ed-43ee-80c8-a6fdf5680033" />
 
 ## Steps to Run (local) + requirements.txt
+###1) clone the repo
+###2) Install required Libraries 
+###3) Run the app
+###4) Use local Gradio link to open app in browser
 
-## Hugging Face Link
+### Requiremnts.txt
+gradio
+pandas
+nflreadpy
+polars
+pyarrow
+
+## Hugging Face Link: https://huggingface.co/spaces/Sean123abc/nfl-fantasy-draft-grader 
+
 ## Testing (what you tried + edge cases)
+### What I tried:
+Duplicate player draft: preventing drafting the same player twice, show an error message
+Empty input: drafting with no name or wrong name, reject, and input clears
+Grading checks: cannot grade an incomplete team, show an error, and don't allow until a full team
+Filtering: being able to filter for certain needs without repeatedly pressing a button to save each time, so now it updates in real time
+Clearing team: the clear button resets everything, including the overview, not just the team. Make the clear complete by resetting the grade, the merge sort steps, and the previous history
+
+### Edge Cases tested:
+- invalid player name
+- empty input
+- full position
+- duplicate players
+- grading before the team is complete
+- Filtering to very abnormal settings
+
 ## Author & Acknowledgment (sources + AI use, if any)
+chat link: https://chatgpt.com/share/69de828f-4438-83ea-8e41-0a92da306b6d 
+NFL STATS API link: https://github.com/nflverse/nflreadpy?utm_source=chatgpt.com 
